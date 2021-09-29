@@ -8,6 +8,8 @@
 
 ** Outputs for the above**
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/output_1%20week%204%20lab.png)
+
 
 
 
