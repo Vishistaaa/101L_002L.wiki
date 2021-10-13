@@ -1,6 +1,6 @@
 ** Assignment 5 (week 5)**
 
-** Coding for Linda Hall (Library Card) Program -**
+** Coding for Linda Hall (Library Card Check) Program -**
 
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/CodeScreensot_1_Linda_Hall.png)
