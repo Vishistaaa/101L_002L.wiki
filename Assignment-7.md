@@ -1,4 +1,4 @@
-** Assignment 6 (week 6)**
+** Assignment 7 (week 7)**
 
 ** Coding for Fuel Economy -**
 
