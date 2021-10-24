@@ -8,3 +8,4 @@
 
 ** Output for the above**
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Fuel_Economy_Output.png)
