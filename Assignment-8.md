@@ -2,3 +2,4 @@
 
 ** Coding for Weighted Grades -**
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Weighted_Grade_Code_Part_1.png)
