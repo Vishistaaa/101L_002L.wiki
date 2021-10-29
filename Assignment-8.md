@@ -1,4 +1,4 @@
-** Assignment 6 (week 6)**
+** Assignment 8 (week 8)**
 
 ** Coding for Weighted Grades -**
 
