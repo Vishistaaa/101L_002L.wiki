@@ -10,7 +10,7 @@
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Kansas_City_Crime_Code_Part_4.png)
 
-** Outputs for the above**
+** Output for the above**
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Kansas_City_Crime_Ouput.png)
 
