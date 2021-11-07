@@ -8,4 +8,6 @@
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Kansas_City_Crime_Code_Part_3.png)
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Kansas_City_Crime_Code_Part_4.png)
+
 
