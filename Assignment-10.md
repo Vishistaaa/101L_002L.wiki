@@ -8,3 +8,4 @@
 
 ** Outputs for the Above **
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Output1_Word_count.png)
