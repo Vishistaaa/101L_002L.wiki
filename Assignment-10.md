@@ -1,5 +1,6 @@
-** Assignment 2 (week 2)**
+** Assignment 10 (week 12)**
 
 ** Coding for Word Count -**
 
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Word_count_code_part1.png)
 
