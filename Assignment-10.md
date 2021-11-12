@@ -6,3 +6,5 @@
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Word_count_code_part2.png)
 
+** Outputs for the Above **
+
