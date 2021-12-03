@@ -7,3 +7,5 @@
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Inheritance_code_part_2.png)
 
 ![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Inheritance_code_part_3.png)
+
+** Output for the above**
