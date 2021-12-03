@@ -1,3 +1,5 @@
 ** Assignment 12 (week 14)**
 
 ** Coding for Inheritance Program -**
+
+![](https://github.com/Vishistaaa/101L_002L/blob/main/Results/Inheritance_code_part_1.png)
